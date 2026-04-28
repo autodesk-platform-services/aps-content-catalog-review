@@ -1,0 +1,34 @@
+---
+description: APS Content Catalog project workflow and planning requirements
+alwaysApply: true
+---
+
+# APS Content Catalog Project Workflow
+
+## Development Workflow
+
+### 1. Planning First - Always
+- **NEVER** create or update any code before user confirmation
+- **ALWAYS** start with a plan using SwitchMode to Plan mode
+- Save the plan with detailed steps before implementation
+- Wait for explicit user confirmation before proceeding to implementation
+
+### 2. API Focus
+- Primary focus: **APS Content Catalog API**
+  - Reference: https://aps-stg.autodesk.com/en/docs/content_catalog/v2/reference/http/
+- Use other **APS APIs** as much as possible
+  - Reference: https://aps.autodesk.com/developer/documentation
+
+### 3. Confirmation Checkpoints
+Before any code changes, confirm:
+- [ ] Plan reviewed and approved
+- [ ] Implementation approach agreed upon
+- [ ] User explicitly confirmed to proceed
+
+## Quick Reference
+
+```
+User Request → Plan Mode → Save Plan → Get Confirmation → Implement
+```
+
+**Remember**: Code changes only happen AFTER user says "go ahead", "proceed", "implement", or similar explicit approval.
