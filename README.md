@@ -7,7 +7,11 @@ A comprehensive Node.js web application for navigating and interacting with Auto
 
 ## Demo Video
 
-📺 **[Watch Demo Video](./ContentCatalogDemo.mp4)** - See the application in action, including navigation, preview, translation, and download features.
+📺 **Watch the application in action** - See navigation, preview, translation, and download features:
+
+[![APS Content Catalog Navigator Demo](https://img.youtube.com/vi/f-9JL_nDoUM/maxresdefault.jpg)](https://www.youtube.com/watch?v=f-9JL_nDoUM)
+
+**[Click here to watch the demo video](https://www.youtube.com/watch?v=f-9JL_nDoUM)**
 
 ## Features
 
