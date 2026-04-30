@@ -79,22 +79,6 @@
         .error-message.show {
             display: block;
         }
-        
-        .info-box {
-            background: #fff3cd;
-            border: 1px solid #ffc107;
-            color: #856404;
-            padding: 1rem;
-            border-radius: 6px;
-            margin-top: 2rem;
-            font-size: 0.9rem;
-            text-align: left;
-        }
-        
-        .info-box strong {
-            display: block;
-            margin-bottom: 0.5rem;
-        }
     </style>
 </head>
 <body>
@@ -106,15 +90,6 @@
         <div id="errorMessage" class="error-message"></div>
         
         <a href="/oauth/login" class="login-btn">Login with Autodesk</a>
-        
-        <div class="info-box">
-            <strong>⚠️ Configuration Required</strong>
-            Before logging in, make sure to:
-            <ul style="margin-top: 0.5rem; margin-left: 1.5rem;">
-                <li>Add your APS credentials to <code>.env</code></li>
-                <li>Set callback URL to: <code>http://localhost:3002/oauth/callback</code></li>
-            </ul>
-        </div>
     </div>
     
     <script>

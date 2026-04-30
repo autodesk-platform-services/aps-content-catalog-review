@@ -26,6 +26,15 @@ router.get('/callback', async (req, res) => {
     req.session.refreshToken = tokenData.refresh_token;
     req.session.expiresAt = Date.now() + (tokenData.expires_in * 1000);
     
+    // Fetch user profile
+    try {
+      const userProfile = await apsClient.getUserProfile(tokenData.access_token);
+      req.session.userProfile = userProfile;
+    } catch (profileError) {
+      console.error('Error fetching user profile:', profileError.message);
+      // Continue even if profile fetch fails
+    }
+    
     res.redirect('/');
   } catch (error) {
     console.error('Error during OAuth callback:', error.message);
