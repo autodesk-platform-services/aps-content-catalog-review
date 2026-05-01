@@ -7,10 +7,6 @@
 
 A comprehensive Node.js web application for navigating and interacting with Autodesk Platform Services (APS) Content Catalog API. Navigate through Forma/ACC hubs, collections, contents, revisions, and representations with 3-legged OAuth authentication and advanced features.
 
-### Topics
-
-`nodejs` `express` `aps` `autodesk` `content-catalog` `forma` `acc` `oauth2` `3d-viewer` `svf2` `model-derivative` `data-management` `oss` `tree-view` `pagination` `ai-generated`
-
 > **⚠️ AI-Generated Code Disclaimer**  
 > This project was developed with assistance from Cursor AI. All code, documentation, and implementation were generated through AI-assisted development. While the code has been tested and reviewed, users should verify functionality for their specific use cases.
 
