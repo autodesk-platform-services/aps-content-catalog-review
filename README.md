@@ -1,6 +1,15 @@
 # APS Content Catalog Navigator
 
+[![Node.js](https://img.shields.io/badge/Node.js-18%2B-green.svg)](https://nodejs.org/)
+[![Express](https://img.shields.io/badge/Express-4.x-blue.svg)](https://expressjs.com/)
+[![License](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![APS](https://img.shields.io/badge/APS-v2-orange.svg)](https://aps.autodesk.com/)
+
 A comprehensive Node.js web application for navigating and interacting with Autodesk Platform Services (APS) Content Catalog API. Navigate through Forma/ACC hubs, collections, contents, revisions, and representations with 3-legged OAuth authentication and advanced features.
+
+### Topics
+
+`nodejs` `express` `aps` `autodesk` `content-catalog` `forma` `acc` `oauth2` `3d-viewer` `svf2` `model-derivative` `data-management` `oss` `tree-view` `pagination` `ai-generated`
 
 > **⚠️ AI-Generated Code Disclaimer**  
 > This project was developed with assistance from Cursor AI. All code, documentation, and implementation were generated through AI-assisted development. While the code has been tested and reviewed, users should verify functionality for their specific use cases.
@@ -295,6 +304,18 @@ Potential features for future development:
 - Export capabilities
 - Multi-language support
 
+## About
+
+APS Content Catalog Navigator - A comprehensive Node.js application for navigating Autodesk Platform Services Content Catalog API with tree view, auto-translation, and smart downloads.
+
+### Resources
+- [Documentation](./IMPLEMENTATION_PLAN.md)
+- [Demo Video](https://www.youtube.com/watch?v=f-9JL_nDoUM)
+
+### Related Projects
+- [APS SDK Node](https://github.com/autodesk-platform-services/aps-sdk-node)
+- [APS Tutorials](https://aps.autodesk.com/tutorials)
+
 ## Contributing
 
 Contributions are welcome! Please feel free to submit issues or pull requests.
@@ -309,6 +330,12 @@ Contributions are welcome! Please feel free to submit issues or pull requests.
 - Users should test thoroughly in their own environments
 - No warranty is provided for production readiness or completeness
 - Always refer to official Autodesk Platform Services documentation for authoritative guidance
+
+## Written by
+
+AI-Generated with [Cursor](https://cursor.sh/) - AI-powered code editor
+
+**Human Oversight**: Zhong Wu, Autodesk Partner Development
 
 ## License
 
